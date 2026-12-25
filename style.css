@@ -74,9 +74,9 @@ body {
 }
 
 .right-text {
-  text-align: right;
+  text-align:right;
   font-style: italic;
-  padding-right: 50px;
+  margin-right: 200px;
 }
 
 
@@ -102,5 +102,5 @@ body {
 }
 
 @media (max-width="480px") {
-    
+
 }
